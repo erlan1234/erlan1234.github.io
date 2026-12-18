@@ -4,7 +4,7 @@
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-		<title>Happy Birthday, Bungaa</title>
+		<title>Happy Birthday, Mommyy</title>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
@@ -1215,7 +1215,7 @@
 			<section class="scene scene-letter" data-scene="5" data-mood="dawn">
 				<div class="scene-inner">
 					<article class="letter">
-						<p class="letter-open rise" style="--i: 0">Buat kamu, Bungaa sayang,</p>
+						<p class="letter-open rise" style="--i: 0">Buat kamu, Mommyy,</p>
 						<p class="rise" style="--i: 1">
 							Aku nggak pinter nyusun kata, jadi aku bikin halaman ini aja. Setiap warna, setiap
 							animasi kecil di sini, aku pilih sambil mikir: kira-kira kamu bakal senyum nggak ya
@@ -1279,7 +1279,7 @@
 					},
 					{
 						src: "../images/bungaa-3.jpg",
-						caption: "Bungaa, my favorite person ♡",
+						caption: "Mommyy, my favorite person ♡",
 						position: "center 35%",
 					},
 				];
@@ -1287,7 +1287,7 @@
 				/* Tanpa ?name= pun halaman ini tetap buat dia */
 				var params = new URLSearchParams(window.location.search);
 				var rawName = (params.get("name") || "").trim();
-				var displayName = rawName ? capitalize(rawName) : "Bungaa";
+				var displayName = rawName && !/^sayang+$/i.test(rawName) ? capitalize(rawName) : "Mommyy";
 
 				function capitalize(value) {
 					return value.charAt(0).toUpperCase() + value.slice(1);
