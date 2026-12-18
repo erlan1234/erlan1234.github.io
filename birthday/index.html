@@ -4,7 +4,7 @@
 		<meta charset="UTF-8" />
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-		<title>Birthday Surprise</title>
+		<title>Happy Birthday, Bungaa</title>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
@@ -1215,7 +1215,7 @@
 			<section class="scene scene-letter" data-scene="5" data-mood="dawn">
 				<div class="scene-inner">
 					<article class="letter">
-						<p class="letter-open rise" style="--i: 0">Buat kamu sayang,</p>
+						<p class="letter-open rise" style="--i: 0">Buat kamu, Bungaa sayang,</p>
 						<p class="rise" style="--i: 1">
 							Aku nggak pinter nyusun kata, jadi aku bikin halaman ini aja. Setiap warna, setiap
 							animasi kecil di sini, aku pilih sambil mikir: kira-kira kamu bakal senyum nggak ya
@@ -1268,21 +1268,26 @@
 				/* position = bagian foto yang dipertahankan waktu dipotong jadi polaroid */
 				var photos = [
 					{
-						src: "../images/sayang-1.jpg",
+						src: "../images/bungaa-1.jpg",
 						caption: "look at my pretty girll!!!",
-						position: "center 85%",
+						position: "center 35%",
 					},
 					{
-						src: "../images/sayang-2.jpg",
+						src: "../images/bungaa-2.webp",
 						caption: "my fineshytt!!!",
 						position: "center 40%",
+					},
+					{
+						src: "../images/bungaa-3.jpg",
+						caption: "Bungaa, my favorite person ♡",
+						position: "center 35%",
 					},
 				];
 
 				/* Tanpa ?name= pun halaman ini tetap buat dia */
 				var params = new URLSearchParams(window.location.search);
 				var rawName = (params.get("name") || "").trim();
-				var displayName = rawName ? capitalize(rawName) : "Sayangg";
+				var displayName = rawName ? capitalize(rawName) : "Bungaa";
 
 				function capitalize(value) {
 					return value.charAt(0).toUpperCase() + value.slice(1);
